@@ -1,0 +1,273 @@
+Q: Which of the following are considered the four ancient river valley civilizations?
+A: Ancient China, Ancient Egypt, Ancient India, Ancient Mesopotamia
+C1: Ancient Greece, Ancient India, Ancient Rome, Ancient Russia
+C2: Ancient Babylonia, Ancient Greece, Ancient Rome, Shang China
+C3: Ancient Egypt, Ancient Japan, Ancient Rome, Ancient Sumer
+
+Q: Who was responsible for the Swedish Gymnastics movement system?
+A: Per Henrik Ling
+C1: Dr. Johan Mezger
+C2: Dr. George Taylor
+C3: Hippocrates
+
+Q: What kind of activity was ancient gymnastics?
+A: Exercise, massage, and baths at the gymnasiums
+C1: Acrobatic tumbling performances
+C2: Study of physics of movement
+C3: Medical-only exercise programs
+
+Q: A group of individuals with the same special conditions is called:
+A: Special population
+C1: Disabled population
+C2: Skewed segment
+C3: Special segment
+
+Q: The first known code of medical ethics was:
+A: The Code of Hammurabi
+C1: Babylonian Treatise
+C2: Hippocratic Oath
+C3: Hippocratic Corpus
+
+Q: The Dutch doctor who popularized massage terminology was:
+A: Johan Mezger
+C1: Cornelius Celsus
+C2: Per Henrik Ling
+C3: John Grosvenor
+
+Q: What situation catalyzed massage legitimacy around 1900?
+A: All of the above
+C1: Unqualified educators
+C2: Poor training standards
+C3: Inconsistent education
+
+Q: The ancient Greek health regimen included:
+A: Exercise, massage, rest, diet, cleanliness
+C1: Vedas
+C2: Mythological stories
+C3: Military gymnastics only
+
+Q: Which disability did Japanese massage therapists often have?
+A: Blindness
+C1: Amputation
+C2: Deafness
+C3: Leprosy
+
+Q: The author of The Art of Massage was:
+A: George H. Taylor
+C1: Kellogg
+C2: Emil Kleen
+C3: Celsus
+
+Q: Renaissance anatomical artist focused on muscles:
+A: Andreas Vesalius
+C1: Galen
+C2: Descartes
+C3: Leonardo da Vinci
+
+Q: First professional massage association (1894):
+A: Society of Trained Masseuses
+C1: British Massage Association
+C2: Bodywork Society
+C3: Professional Massage Org
+
+Q: Who separated massage from movement therapy?
+A: Johan Mezger and Emil Kleen
+C1: Taylor and Feldenkrais
+C2: Ling and Cibot
+C3: Alexander and Trager
+
+Q: Massage historically relates to:
+A: Exercise and physical therapy
+C1: Aromatherapy
+C2: Pharmaceuticals
+C3: Herbal medicine
+
+Q: Who brought Swedish Movement Cure to America?
+A: Dr. Emil Kleen
+C1: Tiffany Field
+C2: John Kellogg
+C3: George Taylor
+
+Q: Neuromuscular bodywork includes:
+A: Muscle energy techniques and trigger point therapy
+C1: Reiki
+C2: Lymph drainage
+C3: Myofascial only
+
+Q: Working in a spa requires:
+A: Teamwork and flexibility
+C1: Independent business
+C2: Only massage tasks
+C3: No collaboration
+
+Q: A medical spa is:
+A: A facility with licensed doctors and spa services
+C1: Clinical-only
+C2: Pharmacy-based
+C3: Referral-only
+
+Q: Touch research has already shown the beneficial effects of massage on:
+A: Premature infants, fibromyalgia, asthma, diabetes
+C1: All of the senses
+C2: Employment, income, and expenses
+C3: Paralysis and blindness
+
+Q: Father of modern medicine:
+A: Hippocrates
+C1: Galen
+C2: Hammurabi
+C3: Da Vinci
+
+Q: Which of the following rivers did NOT support an ancient river valley civilization?
+A: Amazon River
+C1: Amazon River
+C2: Euphrates River
+C3: Indus River  
+C4: Nile River
+
+Q: What distinction does the Indus Valley civilization hold compared with the other ancient river valley civilizations?
+A: It supplied the least amount of written records.
+C1: It is the oldest.
+C2: It developed a system of complex visual messages.
+C3: It supplied the least amount of written records. 
+C4: It was the smallest.
+
+Q: What term is used for the servants who provided special massage treatments to the ancient Greek athletes?
+A: Alipate 
+C1: Hippocrates
+C2: Socrates
+C3: Modalities
+C4: Alipate  
+
+Q: Which of the following is NOT an original holistic method of Hippocrates?
+A: Exercise
+C1: Fresh air
+C2: Prayer
+C3: Cleanliness
+C4: Exercise   
+
+Q: True or False? Anatripsis is a method of rubbing designed to decrease circulation.
+A: False
+C1: True
+C2: False
+
+Q: True or False? The main difference in the development of massage between Europe and the Arab world during the Middle Ages is that Europe was under the influence of the Church.
+A: True
+C1: True
+C2: False  
+
+Q: True or False? Leonardo da Vinci and Andreas Vesalius were both anatomical artists during the Renaissance.
+A: True
+C1: True
+C2: False  
+
+Q: True or False? Per Henrik Ling’s motivation to develop Swedish Gymnastics stemmed from his chronic elbow pain that manifested itself during fencing.
+A: True
+C1: True
+C2: False  
+
+Q: True or False? Massage therapists started organizing professional associations in the late 1800s to counteract the unfair labor practices being imposed on them by the hospitals.
+A: True
+C1: True
+C2: False 
+
+Q: True or False? Dr. John Harvey Kellogg wrote The Art of Massage.
+A: True
+C1: True
+C2: False  
+
+Q: True or False? The Alexander Technique is an example of a deep tissue modality.
+A: False
+C1: True
+C2: False  
+
+Q: True or False? The Hippocratic Oath incorporates patient confidentiality.
+A: True
+C1: True
+C2: False  
+
+Q: How is the skin unique as a sensory organ?
+A: It is the largest sensory organ.
+C1: It remains in a constant state of readiness.
+C2: It is a major structure of the integumentary system.
+C3: It is the largest sensory organ.
+C4: All of the above  
+
+Q: True or False? Energy modalities have the unique distinction of being proven by scientific methods.
+A: False
+C1: True
+C2: False  
+
+Q: True or False? One reason massage is becoming more and more recognized as a legitimate medical treatment is due to government-sponsored research.
+A: True
+C1: False
+C2: True  
+
+Q: What is the term that describes the ritualistic or religious activity of rubbing oil into the skin?
+A: Anointing
+C1: Massaging
+C2: Anointing
+C3: Touch researchC4: Therapy  
+
+Q: What is the French term that has been used to refer to a female massage therapist?
+A: Masseuse
+C1: Masseuse
+C2: Masseur
+C3: Masseuette
+C4: Massage therapist  
+
+Q: Who created the Touch Research Institute at the University of Miami's School of Medicine?
+A: Tiffany Field, PhD
+C1: Tiffany Field, PhD
+C2: Per Henrik Ling
+C3: Leonardo da Vinci
+C4: Hippocrates  
+
+Q: What was the first commercial ______ to be established in America in 1790?
+A: Spa
+C1: Spa
+C2: Massage Parlor 
+C3: Hot spring
+C4: Sauna
+
+Q: _________ therapy is a deep tissue modality that manipulates the rhythmic flow of cerebrospinal fluid that bathes the brain and spinal cord.
+A: Craniosacral
+C1: Sinus
+C2: Superficial
+C3: Craniosacral
+C4: Effleurage
+
+Q: A long, gliding Swedish massage stroke is known as
+A: Effleurage
+C1: Effleurage
+C2: Petrissage
+C3: Tapotement
+C4: Masseuse 
+
+Q: Scientific research has indicated that _____ is required for healthy growth, development, and immune function.
+A: Touch
+C1: Massage
+C2: Exercise
+C3: Touch
+C4: Smell  
+
+Q: The acronym CAM stands for
+A: Complimentary Alternative Medicine
+C1: Complementary Alternative Massage
+C2: Complimentary Alternative Medicine
+C3: Centralized Alternative Medicine.
+C4: Certified Allied Medicine.  
+
+Q: An exciting trend in contemporary massage therapy as part of the American healthcare system is that _______ companies are beginning to recognize massage as a legitimate medical treatment instead of a luxury without medical benefits.
+A: Insurance
+C1: Healthcare
+C2: Insurance
+C3: Nursing Home
+C4: Medicare
+
+Q: The ancient Chinese medical reference, the _______, recommended controlled breathing and a system of exercises and positions for healthcare that likely served as the inspiration for Per Henrik Ling's Swedish Gymnastics.
+A: Chi Gong
+C1: Lee Chang
+C2: Hippocrates
+C3: Chi Gong
+C4: Andreas Vesalius 

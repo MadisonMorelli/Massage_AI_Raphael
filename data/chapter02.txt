@@ -1,0 +1,296 @@
+Q: Which definition best describes client boundaries?
+A: The physical and conceptual considerations that help clients feel safe and secure
+C1: Difficult treatments
+C2: Strict rules
+C3: None of the above
+
+Q: Two legal and ethical aspects of professionalism:
+A: Confidentiality and informed consent
+C1: Membership
+C2: Standards only
+C3: Business practice
+
+Q: Difference between licensure and certification:
+A: Licensure is mandatory and certification is voluntary
+C1: Licensure is national
+C2: Same thing
+C3: Certification required everywhere
+
+Q: Purpose of government regulations:
+A: Public safety and ethical care
+C1: Create difficulty
+C2: Protect titles only
+C3: Organization rules
+
+Q: Standards of practice:
+A: Rules for quality care and conduct
+C1: Complaint process
+C2: Guidelines only
+C3: Consent form
+
+Q: Informed consent means:
+A: Agreement after understanding risks
+C1: Therapist rights
+C2: Client rules
+C3: Data collection
+
+Q: What does NOT convey security:
+A: Dim lighting
+C1: Safe location
+C2: Privacy
+C3: Music
+
+Q: Why is confidentiality important:
+A: Builds trust
+C1: Share info
+C2: Improve treatment
+C3: Consult others
+
+Q: Ethical decisions:
+A: Are not always clear
+C1: Always easy
+C2: Not important
+C3: Expert only
+
+Q: Professional attire:
+A: Form-fitting functional clothes
+C1: Jewelry
+C2: Loose clothing
+C3: Long fabrics
+
+Q: First impressions relate to:
+A: Professionalism
+C1: Transference
+C2: Licensure
+C3: Registration
+
+Q: Countertransference is when:
+A: The therapist projects inappropriate and irrelevant expectations on a client
+C1: Knowledge transfer about massage is transferred by the practitioner into the massage sessions
+C2: Client feelings and expectations incorporated into relationships with their therapists
+C3: Relationship that transforms into a therapeutic relationship
+
+Q: NCBTMB:
+A: Sets national standards
+C1: Regulates all
+C2: School requirements
+C3: Fees
+
+Q: NOT part of professionalism:
+A: Specialization
+C1: Business practice
+C2: Competency
+C3: Integrity
+
+Q: AMTA stands for:
+A: American Massage Therapy Association
+C1: American Massage Training Academy
+C2: Association of Massage Therapist Apprentices
+C3: Association of Massage Therapy Americans
+
+Q: What is a characteristic of therapeutic massage that distinguishes it from wellness massage?
+A: Treats specific muscular conditions
+C1: General relaxation
+C2: Health maintenance
+C3: Circulation benefits
+
+Q: Scope vs ethics:
+A: All of the above
+C1: A scope of practice limits the services a therapist can perform.
+C2: A code of ethics is a set of guidelines that therapists should follow.
+C3: Codes of ethics are often established by professional organizations
+
+Q: ABMP:
+A: Associated Bodywork and Massage Professionals
+C1: Association for Bodywork and Massage Promotion
+C2: Association of Bodywork Massage Practices 
+C3: Accepted Bodywork and Massage Practices
+
+Q: Licensure vs certification:
+A: Licensure is state-based, while Certification is not
+C1: Required to have both in all states
+C2: They are the same
+C3: Certification only, Licensure is recommended 
+
+Q: Which of the following is the name for the zone described as "for conversing with acquaintances"?
+A: Social
+C1: Public
+C2: Intimate
+C3: Personal
+
+Q: Transference:
+A: Client projects unresolved issues in another relationship onto a massage therapist
+C1: Personal and professional roles overlap
+C2: A massage therapist projects unresolved feelings onto a client
+C3: A client switches therapists
+
+Q: Which of the following is not a step in resolving an ethical dilemma:
+A: Consulting someone you trust
+C1: Identify the problem
+C2: Identify the conflict
+C3: Determining best action
+
+Q: Ultimate boundary violation:
+A: Sexualizing session
+C1: Violating patient confidentiality
+C2: Not providing an informed consent form
+C3: Not having a certification
+
+Q: True or False? The scope of practice for massage therapy is standardized into three areas: wellness, therapeutic, and clinical.
+A: True
+C1: True
+C2: False
+
+Q: True or False? The national certification exam offered by NCBTMB is voluntary except in states where licensure requires it.
+A: True
+C1: True
+C2: False
+
+Q: True or False? An unethical practice negatively reflects on an individual massage therapists practice but not the profession as a whole.
+A: False
+C1: True
+C2: False
+
+Q: True or False? Consent allows stopping anytime:
+A: True
+C1: True
+C2: False
+
+Q: True or False? Always greet by last name:
+A: False
+C1: True
+C2: False
+
+Q: True or False? If a client develops an erection, the treatment must be stopped.
+A: False
+C1: True
+C2: False
+
+Q: True or False? A court of law can subpoena any portion of your client files, including account balances.
+A: True
+C1: True
+C2: False
+
+Q: True or False? A client saying that he or she loves you is an example of transference.
+A: True
+C1: True
+C2: False
+
+Q: True or False? Appropriate clothing for professional massage therapists includes short-sleeve shirts and loose-fitting clothes.
+A: True
+C1: True
+C2: False
+
+Q: True or False? The level of education required to become a massage therapist is regulated by ABMP.
+A: False
+C1: True
+C2: False
+
+Q: __________ and __________ are the cornerstones of a successful massage practice.
+A: Ethics and professionalism
+C1: Ethics and professionalism
+
+Q: __________ massage requires a higher level of education and uses advanced massage techniques than wellness massage.
+A: Clinical
+C1: Clinical
+C2: Therapeutic
+C3: Relaxation
+C4: Sports
+
+Q: The process of obtaining a license from a state government is known as __________.
+A: Licensure
+C1: Licensure
+C2: Certification
+C3: Registration
+C4: Accreditation
+
+Q: A set of guiding principles based on right and wrong is commonly known as __________.
+A: Ethics
+C1: Ethics
+C2: Laws
+C3: Standards
+C4: Policies
+
+Q: Specific rules and procedures for professional conduct and quality of care that all members of a profession should follow are known as __________ of __________.
+A: Standards of practice
+C1: Standards of practice
+C2: Code of ethics
+C3: Scope of practice
+C4: Rules of conduct
+
+Q: A __________ of __________ outlines the limits of a massage therapist's service determined by legal, educational, and competency factors.
+A: Scope of practice
+C1: Scope of practice
+C2: Standards of practice
+C3: Code of ethics
+C4: Professional boundaries
+
+Q: Accepting the consequences of your actions and claiming responsibility for your decisions is known as __________.
+A: Accountability
+C1: Accountability
+C2: Responsibility
+C3: Ethics
+C4: Integrity
+
+Q: Ethics can be defined as
+A: Rules of conduct based on integrity and differentiating right from wrong
+C1: Making rules for clients
+C2: The willingness to participate in the massage profession
+C3: A set of guidelines that dictates your massage practice
+C4: Rules of conduct based on integrity and differentiating right from wrong
+
+Q: Professionalism is best described as
+A: The ethical conduct, goals, and qualities characterized by a profession
+C1: The ethical conduct, goals, and qualities characterized by a profession
+C2: Demonstrating happy behavior with clients
+C3: A clean and safe treatment room
+C4: The ethical codes established by government regulation
+
+Q: Which of the following best describes a scope of practice?
+A: A practitioner's service limits and boundaries as determined by legal, educational, competency, and accountability factors
+C1: Parameters for activity and quality of the practice that are to be followed by all members of a profession
+C2: Conceptual boundaries
+C3: State licensure requirements
+C4: A practitioner's service limits and boundaries as determined by legal, educational, competency, and accountability factors
+
+Q: A code of ethics can be described as
+A: A commonly accepted set of guidelines or principles of conduct that governs professional conduct
+C1: An unspoken method of communication between therapists and clients that is used to determine the clients' needs for treatment
+C2: The physical boundaries of a professional relationship
+C3: The primary difference between licensure and certification
+C4: A commonly accepted set of guidelines or principles of conduct that governs professional conduct
+
+Q: Why do ethics and professionalism promote successful massage practice?
+A: They promote safe and consistent care with a client-centered focus.
+C1: They prevent personal accountability.
+C2: They promote safe and consistent care with a client-centered focus.
+C3: They help the therapist convince the client that he or she needs treatment.
+C4: They facilitate transference in a professional-client relationship.
+
+Q: Which of the following are factors of professionalism?
+A: Sanitation, hygiene, and safety
+C1: Sanitation, hygiene, and safety
+C2: Number of clients you see on a weekly basis
+C3: The laws that are established by the AMTA
+C4: The nutritional recommendations therapists make for clients
+
+Q: __________ is the principle of keeping a client's information private except under limited circumstances.
+A: Confidentiality
+C1: Confidentiality
+C2: Privacy
+C3: Ethics
+C4: Accountability
+
+Q: A massage therapist falling in love with a client may be a sign of __________.
+A: Countertransference
+C1: Transference
+C2: Countertransference
+C3: Boundary crossing
+C4: Dual relationship
+
+Q: When personal and professional roles overlap, it is known as a __________ __________.
+A: Dual relationship
+C1: Dual relationship
+C2: Boundary violation
+C3: Ethical conflict
+C4: Professional overlap

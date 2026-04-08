@@ -1,0 +1,202 @@
+Q: Physiology can be defined as the study of
+A: The functions of an organism or any of its individual parts
+C1: The functions of an organism or any of its individual parts
+C2: The structures of the body
+C3: Contraindication
+C4: Disease processes
+
+Q: The function of a semipermeable membrane is to
+A: Act as a gatekeeper of nutrient and waste exchange for the cell
+C1: Prevent water from moving in and out of the cell
+C2: Act as a gatekeeper of nutrient and waste exchange for the cell
+C3: Propel cells through interstitial fluid
+C4: Help solid particles actively disperse themselves evenly throughout a liquid
+
+Q: Which of the following lists the three types of muscle tissue?
+A: Skeletal, cardiac, smooth
+C1: Skeletal, cardiac, scar
+C2: Structural, hypertonic, scar
+C3: Skeletal, cardiac, smooth
+C4: Ligament, skeletal, tendon
+
+Q: Which of the following best describes the composition of connective tissue?
+A: Living cells suspended in nonliving extracellular matrix that is secreted by those cells
+C1: Ground substance that secretes connective tissue cells and collagen fibers
+C2: Vascular epithelial tissue on top of extracellular matrix
+C3: Collagen and elastin cells that produce connective tissue matrix, all suspended in protein
+C4: Living cells suspended in nonliving extracellular matrix that is secreted by those cells
+
+Q: Deep fascia can be found in
+A: And around every skeletal muscle
+C1: The hyaline cartilage
+C2: The hypodermis
+C3: Every neuron
+C4: And around every skeletal muscle
+
+Q: Without oxygen, what happens to cells?
+A: They suffer and eventually die.
+C1: They suffer and eventually die.
+C2: They reproduce to transport extra carbon dioxide.
+C3: They thrive and find more oxygen.
+C4: They hibernate and are inactive until oxygen is present.
+
+Q: The types of joints are
+A: Synarthrotic, amphiarthrotic, and diarthrotic
+C1: Movable, false, and floating
+C2: Synarthrotic, amphiarthrotic, and diarthrotic
+C3: Osteoblastic, osteoclastic, and osteocytotoxic
+C4: Smooth, fibrous, and synovial
+
+Q: Bony landmarks are
+A: Projections and depressions on bones that are used as reference points
+C1: Projections and depressions on bones that are used as reference points
+C2: Projections of cartilage where muscles attach
+C3: Articular cartilage at the ends of bones
+C4: The central core of long bones where red blood cells are manufactured
+
+Q: Which of the following statements is true?
+A: Bones are alive, they are supplied by nerves and blood, and they grow and change.
+C1: Bones are hollow and empty, functioning only as support structures.
+C2: Bones are alive, they are supplied by nerves and blood, and they grow and change.
+C3: Bones are made of dead materials such as hair and fingernails, and they grow when more dead bone cells are deposited on the outside of the existing bone.
+C4: Bones are alive because they receive nutrition from the tendons that attach them to the live muscle tissue.
+
+Q: Which body cavity is the least protected from trauma?
+A: Abdominal cavity
+C1: Thoracic cavity
+C2: Pelvic cavity
+C3: Abdominal cavity
+C4: Cranial cavity
+
+Q: Which of the following statements is true?
+A: Muscles pull on the bones to create movement.
+C1: Bones push on the muscles to create movement.
+C2: Bones pull on the muscles to create movement.
+C3: Ligaments tighten up to create movement.
+C4: Muscles pull on the bones to create movement.
+
+Q: The three functions of the muscular system are
+A: Creating movement, producing heat, supporting and maintaining posture
+C1: Providing levers for the bones, making hair grow longer, and critical thinking
+C2: Eating, breathing, and sleeping
+C3: Creating movement, producing heat, supporting and maintaining posture
+C4: Smoothing the skin, creating cardiac rhythm, and stretching the skeleton
+
+Q: Which of the following is not a condition of the circulatory system?
+A: Varicose veins
+C1: Edema
+C2: Low blood pressure
+C3: Varicose veins
+C4: Bruise  
+
+Q: The fibrous connective tissue surrounding bundles of muscle cells, nerves, and blood vessels is called
+A: Fascia
+C1: Intercalated disc
+C2: Fascia
+C3: Nodes of Ranvier
+C4: Myofibril  
+
+Q: Anatomy can be defined as the study of
+A: Structures of the body
+C1: Disease processes
+C2: Function of an organism or any of its individual parts
+C3: Contraindication
+C4: Structures of the body  
+
+Q: The basic unit of life is the
+A: Cell
+C1: Blood
+C2: Organism
+C3: Muscle
+C4: Cell  
+
+Q: A reflex arc can be described as the
+A: Path within the nervous system starting with the stimulus and ending with a response
+C1: Sensory neuron's path from the stimulus to the CNS
+C2: Two sensory neurons and one motor neuron
+C3: Path within the nervous system starting with the stimulus and ending with a response
+C4: Pathway of a motor neuron from the CNS to the PNS
+
+Q: The proprioceptors most important to massage therapy include
+A: Interceptors, exteroceptors, and visceroceptors
+C1: Cervical plexus, brachial plexus, lumbar plexus, and sacral plexus
+C2: Muscle spindles and Golgi tendon organs
+C3: Dorsal ramus and ventral ramus
+C4: Interceptors, exteroceptors, and visceroceptors
+
+Q: The sympathetic nervous system responds
+A: In preparation for an emergency with increased blood supply to the muscles and increased heart rate  
+C1: When a person is asleep with rapid eye movement (REM)
+C2: In a resting and digesting mode, in which the heart slows down, breathing rate decreases, and muscles relax
+C3: To a relaxation massage with decreased digestive activity
+C4: In preparation for an emergency with increased blood supply to the muscles and increased heart rate  
+
+Q: The situation when a muscle is stretched too quickly and the muscle spindles cause the muscle to contract is called a
+A: Stretch reflex
+C1: Flexor reflex
+C2: Stretch reflex
+C3: Withdrawal reflex
+C4: Tendon reflex  
+
+Q: Which of the following is true?
+A: The more a nerve track has been reinforced, the more difficult it is to unlearn and relearn the associated behavior.
+C1: The more a nerve track has been reinforced, the more difficult it is to unlearn and relearn the associated behavior.
+C2: A nerve track is any path from a motor neuron to the CNS to the sensory neuron to the effector.
+C3: An nerve track is established only if its associated behavior is learned correctly.
+C4: Nerve tracks form along the spinal cord, dorsal and ventral rami, and spinal nerves.  
+
+Q: A nerve plexus can be described as
+A: A large network of intertwined nerves that serve a common area of the body
+C1: The central structure of a neuron that has an axon and dendrites extending from it
+C2: A section of spinal cord with the same nomenclature as the vertebrae that surround it
+C3: A large network of intertwined nerves that serve a common area of the body
+C4: A rapid and automatic response in which the nervous system senses a dangerous situation  
+
+Q: The parasympathetic nervous system has motor pathways that arise from the
+A: Cranial and sacral portions of spinal nerves
+C1: Cervical and brachial portions of spinal nerves
+C2: Thoracic and lumbar portions of spinal nerves
+C3: Cranial and sacral portions of spinal nerves
+C4: Lumbar and sacral portions of spinal nerves
+
+Q: The main function of the circulatory system is
+A: Transportation
+C1: Body temperature regulation  
+C1: Blood cell production  
+C2: Contraction of the heart  
+C3: Transportation
+
+Q: Which of the following is true?
+A: Massage promotes circulation, thereby enhancing the delivery of nutrients and removal of waste.
+C1: Massage promotes circulation, thereby enhancing the delivery of nutrients and removal of waste.  
+C1: Massage enhances the circulation of blood but not of the lymphatic fluid.  
+C2: Massage enhances the delivery of nutrients but does not affect the removal of waste products.  
+C3: Massage does not mechanically affect the circulatory system in any way.  
+
+Q: The body regions refer to
+A: General surface anatomy areas
+C1: General surface anatomy areas  
+C1: Interior body sections  
+C2: The anterior and posterior body cavities  
+C3: Cephalad and caudad physiology  
+
+Q: The largest organ of the body is the
+A: Skin
+C1: Skin  
+C1: Heart  
+C2: Liver  
+C3: Dermal papillae  
+
+Q: Cutaneous receptors in the skin detect
+A: Pressure, pain, temperature, and touch
+C1: Pressure, pain, temperature, and touch  
+C1: The length of the cuticles to determine the rate of nail growth  
+C2: Nutritional and vitamin imbalances  
+C3: The length of the hair to determine the rate of growth  
+
+Q: Hotter areas of skin are indicative of
+A: Increased circulation
+C1: Increased circulation  
+C1: Deoxygenated blood supply  
+C2: Melanocyte activity  
+C3: Dehydration  
